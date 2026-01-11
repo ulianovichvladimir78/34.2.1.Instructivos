@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Fase 4 · Textos Instructivos · 3.º y 4.º</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-animado"></div>
+
+  <div class="marca-escudo">
+    <img src="assets/img/escudo_escuela.png" alt="Escudo escuela">
+  </div>
+  <div class="marca-firma">
+    <img src="assets/img/firma_azul.png" alt="Autor: El Ruso">
+    <div class="autor-texto">Autor: El Ruso</div>
+  </div>
+
+  <header class="barra-superior">
+    <div class="titulo-oda">
+      Fase 4 · Comprensión y producción de textos instructivos
+    </div>
+    <div class="panel-estado">
+      <div class="reloj">
+        Tiempo: <span id="tiempo">00:00</span>
+      </div>
+      <div class="aciertos">
+        Aciertos: <span id="aciertos">--</span>%
+      </div>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Portada -->
+    <section id="vista-menu" class="vista activa">
+      <div class="cuadro-central">
+        <h1>Textos instructivos · Fase 4</h1>
+        <p class="contenido-general">
+          Contenido: <strong>Comprensión y producción de textos instructivos para realizar actividades escolares y participar en diversos juegos.</strong>
+        </p>
+
+        <div class="subcontenidos">
+          <div class="columna">
+            <h2>3.º año</h2>
+            <ul>
+              <li>Función de los textos instructivos y sus características.</li>
+              <li>Uso de recursos gráficos: diagramas, ilustraciones, cuadros y símbolos.</li>
+              <li>Vocabulario de los instructivos: verbos en infinitivo / imperativo y términos secuenciales.</li>
+              <li>Signos de puntuación: coma, punto, dos puntos y punto y coma.</li>
+            </ul>
+          </div>
+          <div class="columna">
+            <h2>4.º año</h2>
+            <ul>
+              <li>Características de diversos textos instructivos.</li>
+              <li>Verbos en infinitivo o imperativo y términos secuenciales.</li>
+              <li>Orden secuencial de un procedimiento.</li>
+              <li>Ortografía de palabras homónimas.</li>
+              <li>Signos de puntuación en instructivos.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="botonera-principal">
+          <button class="btn" data-ir="vista-3">Actividades de 3.º año</button>
+          <button class="btn" data-ir="vista-4">Actividades de 4.º año</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vista 3º -->
+    <section id="vista-3" class="vista">
+      <div class="cuadro-central">
+        <h1>Actividades de 3.º año</h1>
+        <p>Da clic en la actividad que quieras trabajar.</p>
+        <div class="botonera-actividades">
+          <button class="btn btn-actividad" data-ir="act-3-1">
+            1. Detective de instructivos
+          </button>
+          <button class="btn btn-actividad" data-ir="act-3-2">
+            2. Une el dibujo con el paso correcto
+          </button>
+          <button class="btn btn-actividad" data-ir="act-3-3">
+            3. Elige el verbo correcto
+          </button>
+          <button class="btn btn-actividad" data-ir="act-3-4">
+            4. Pon los signos faltantes
+          </button>
+        </div>
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver a la portada</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vista 4º (solo estructura por ahora) -->
+    <section id="vista-4" class="vista">
+      <div class="cuadro-central">
+        <h1>Actividades de 4.º año</h1>
+        <p>Da clic en la actividad que quieras trabajar.</p>
+        <div class="botonera-actividades">
+          <button class="btn btn-actividad" data-ir="act-4-1">1. Tipos de textos instructivos</button>
+          <button class="btn btn-actividad" data-ir="act-4-2">2. Verbos y términos secuenciales</button>
+          <button class="btn btn-actividad" data-ir="act-4-3">3. Orden secuencial de un procedimiento</button>
+          <button class="btn btn-actividad" data-ir="act-4-4">4. Ortografía de palabras homónimas</button>
+          <button class="btn btn-actividad" data-ir="act-4-5">5. Signos de puntuación en instructivos</button>
+        </div>
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver a la portada</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3º · Actividad 1 -->
+    <section id="act-3-1" class="vista">
+      <div class="cuadro-central">
+        <h1>3.º · Actividad 1 · Detective de instructivos</h1>
+        <p>Lee los tres textos y decide cuál es un <strong>texto instructivo</strong>. Luego da clic en <strong>“Verifico mi respuesta”</strong>.</p>
+
+        <div id="opciones-3-1" class="tarjetas-textos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-3-1">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-3-1">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-3-1">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-3-1" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-3">Volver a actividades de 3.º</button>
+          <button class="btn btn-secundario" data-ir="vista-menu">Portada</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3º · Actividad 2 -->
+    <section id="act-3-2" class="vista">
+      <div class="cuadro-central">
+        <h1>3.º · Actividad 2 · Une el dibujo con el paso correcto</h1>
+        <p>Observa los pasos para <strong>lavarte las manos</strong> y une cada dibujo con el paso que le corresponde. Usa la lista que dice <strong>“Paso correcto”</strong> debajo de cada dibujo y luego da clic en <strong>“Verifico mi respuesta”</strong>.</p>
+
+        <div class="contenedor-act-3-2">
+          <div class="columna-pasos-3-2">
+            <h2>Pasos</h2>
+            <ol>
+              <li><strong>Paso 1:</strong> Abre la llave y mójate bien las manos con agua.</li>
+              <li><strong>Paso 2:</strong> Talla tus manos con jabón, por delante, por detrás y entre los dedos.</li>
+              <li><strong>Paso 3:</strong> Enjuaga muy bien las manos con agua hasta quitar todo el jabón.</li>
+              <li><strong>Paso 4:</strong> Cierra la llave y sécate las manos con una toalla limpia.</li>
+            </ol>
+          </div>
+
+          <div class="columna-dibujos-3-2">
+            <h2>Dibujos</h2>
+            <div id="dibus-3-2" class="tarjetas-dibujos"></div>
+          </div>
+        </div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-3-2">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-3-2">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-3-2">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-3-2" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-3">Volver a actividades de 3.º</button>
+          <button class="btn btn-secundario" data-ir="vista-menu">Portada</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3º · Actividad 3 -->
+    <section id="act-3-3" class="vista">
+      <div class="cuadro-central">
+        <h1>3.º · Actividad 3 · Elige el verbo correcto</h1>
+        <p>Lee cada instrucción y elige el verbo que mejor completa la oración. Observa si debe ir en <strong>infinitivo</strong> o en <strong>imperativo</strong>.</p>
+
+        <div id="frases-3-3" class="tarjetas-frases-verbos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-3-3">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-3-3">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-3-3">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-3-3" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-3">Volver a actividades de 3.º</button>
+          <button class="btn btn-secundario" data-ir="vista-menu">Portada</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3º · Actividad 4 -->
+    <section id="act-3-4" class="vista">
+      <div class="cuadro-central">
+        <h1>3.º · Actividad 4 · Pon los signos faltantes</h1>
+        <p>Lee cada instrucción y elige el signo que falta: <strong>.</strong>, <strong>,</strong>, <strong>:</strong> o <strong>;</strong></p>
+
+        <div id="frases-3-4" class="tarjetas-signos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-3-4">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-3-4">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-3-4">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-3-4" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-3">Volver a actividades de 3.º</button>
+          <button class="btn btn-secundario" data-ir="vista-menu">Portada</button>
+        </div>
+      </div>
+    </section>
+
+  <section id="act-4-1" class="vista">
+      <div class="cuadro-central">
+        <h1>4.º · Actividad 1 · Detective del instructivo correcto</h1>
+        <p>Lee los cuatro textos y marca cuáles son <strong>textos instructivos</strong>. Luego da clic en <strong>“Verifico mi respuesta”</strong>.</p>
+
+        <div id="opciones-4-1" class="tarjetas-textos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-4-1">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-4-1">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-4-1">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-4-1" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver al menú</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="act-4-2" class="vista">
+      <div class="cuadro-central">
+        <h1>4.º · Actividad 2 · Verbos y términos secuenciales</h1>
+        <p>Arrastra cada término secuencial al lugar correcto para completar el instructivo.</p>
+
+        <div class="contenedor-act-4-2">
+          <div class="banco-terminos-4-2">
+            <h2>Términos secuenciales</h2>
+            <div id="banco-4-2" class="banco-terminos"></div>
+          </div>
+          <div class="instructivo-4-2">
+            <h2>Instructivo</h2>
+            <div id="oraciones-4-2" class="oraciones-4-2"></div>
+          </div>
+        </div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-4-2">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-4-2">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-4-2">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-4-2" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver al menú</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="act-4-3" class="vista">
+      <div class="cuadro-central">
+        <h1>4.º · Actividad 3 · Detecta el paso que NO pertenece</h1>
+        <p>Lee los pasos y selecciona cuál NO forma parte del instructivo.</p>
+
+        <div id="pasos-4-3" class="tarjetas-textos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-4-3">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-4-3">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-4-3">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-4-3" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver al menú</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="act-4-4" class="vista">
+      <div class="cuadro-central">
+        <h1>4.º · Actividad 4 · Elige la palabra correcta (homónimas)</h1>
+        <p>Lee cada oración y elige la palabra que completa correctamente el significado.</p>
+
+        <div id="items-4-4" class="tarjetas-signos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-4-4">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-4-4">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-4-4">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-4-4" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver al menú</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="act-4-5" class="vista">
+      <div class="cuadro-central">
+        <h1>4.º · Actividad 5 · Corrige el instructivo (signos)</h1>
+        <p>El instructivo tiene errores de signos de puntuación. Corrígelo seleccionando los signos adecuados.</p>
+
+        <div id="items-4-5" class="tarjetas-signos"></div>
+
+        <div class="panel-controles">
+          <button class="btn" id="btn-verificar-4-5">Verifico mi respuesta</button>
+          <button class="btn btn-secundario" id="btn-respuesta-4-5">Dame la respuesta</button>
+          <button class="btn btn-secundario" id="btn-nuevos-4-5">Nuevos valores / Intentar</button>
+        </div>
+
+        <div id="retro-4-5" class="retroalimentacion"></div>
+
+        <div class="botones-navegacion">
+          <button class="btn btn-secundario" data-ir="vista-menu">Volver al menú</button>
+        </div>
+      </div>
+    </section>
+
+  
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
